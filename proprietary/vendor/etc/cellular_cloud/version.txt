@@ -1,0 +1,4 @@
+version=1.10.23.100
+type=CELLULAR_CLOUD
+subtype=EMUI9
+compatibleVersion=1
