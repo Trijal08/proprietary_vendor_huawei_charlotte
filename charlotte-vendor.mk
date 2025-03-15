@@ -8,4 +8,7 @@
 PRODUCT_SOONG_NAMESPACES += \
     vendor/huawei/charlotte
 
+PRODUCT_PACKAGES += \
+    libril
+
 $(call inherit-product, vendor/huawei/charlotte/charlotte-vendor-blobs.mk)
