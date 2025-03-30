@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="gb2312"?>
+<?xml version="1.0" encoding="utf-8"?>
 <MDAlgoConfig>
     <!--HighSpeed2MidSpeed2LowSpeed Threshold in Raw Domain-->
     <h2mRawThrd>1500</h2mRawThrd>

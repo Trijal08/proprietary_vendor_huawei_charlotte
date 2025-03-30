@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="gb2312"?>
+<?xml version="1.0" encoding="utf-8"?>
 <module_calibration name="ARSR">
 <cali_filter_num>16</cali_filter_num>
 <cali_data0>   256     6    10     2     6    60    76     2     10   60    76    40   172     3     2</cali_data0>

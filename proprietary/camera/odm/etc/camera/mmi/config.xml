@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="utf-8"?>
 <CONFIG_PARA>
         <TEST_LIST value="AFC AFC,AFC PDAF AFC,AFC AFC OIS"/>
         <TEST_LIST_ID value="8 6,6 6 8,8 6 8"/>

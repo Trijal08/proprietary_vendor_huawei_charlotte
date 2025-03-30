@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="utf-8"?>
 <MaintainConfig  Version="MaintainConfig_V1.3" Time="20180129">
     <TraceConfig>
         <Enable>1</Enable>

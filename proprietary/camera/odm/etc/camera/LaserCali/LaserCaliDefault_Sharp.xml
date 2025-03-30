@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="gb2312"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LaserFOVDefConfig>
    <DefaultOffset>12000</DefaultOffset>
    <DefaultCrosstalk>20</DefaultCrosstalk>

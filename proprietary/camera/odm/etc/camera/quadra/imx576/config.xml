@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="utf-8"?>
 <CONFIG_PARA>
         <REMOSAIC_EVLUAM_THRESHOLD value="70"/>
         <REMOSAIC_EVLUAM_CHANGE_DOMAIN value="3"/>

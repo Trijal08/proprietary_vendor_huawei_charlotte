@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="gb2312"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Config>
-    <camera_pos>3</camera_pos> <!-- MHA 对应 3, main camera right-->
-    <fov_scale>1</fov_scale><!-- 副camera fov / 主camera fov--><!-- MHA/DUKE/VV 对应 1.03/1/1.03-->
+    <camera_pos>3</camera_pos> <!-- MHA ???? 3, main camera right-->
+    <fov_scale>1</fov_scale><!-- ??camera fov / ??camera fov--><!-- MHA/DUKE/VV ???? 1.03/1/1.03-->
     <contrast_per>30</contrast_per>
     <hybrid_crop_size_plus>16</hybrid_crop_size_plus>
     <b_distort_corr>0</b_distort_corr>
@@ -36,7 +36,7 @@
     <isoCount>10</isoCount>
     <iso1>
         <iso>512</iso>
-        <appointed_router>-1</appointed_router> <!--0/1/2/3表示monobase/colorbase/coloronly/hybrid, -1表示算法自己判断-->
+        <appointed_router>-1</appointed_router> <!--0/1/2/3????monobase/colorbase/coloronly/hybrid, -1????????????????-->
 
         <color_eps>0.04</color_eps>
         <color_r>4</color_r>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="gb2312"?>
+<?xml version="1.0" encoding="utf-8"?>
 <module_calibration name="DPCC">
 <shutter_thres>0.015</shutter_thres>
 <gain_thres> 768 4096 8192 16384 65536</gain_thres>

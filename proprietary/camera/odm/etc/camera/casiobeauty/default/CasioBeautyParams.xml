@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="GB2312"?>
+<?xml version="1.0" encoding="utf-8"?>
 <!--this is a sample xml file for casio beauty. please show me the range of these paras:beautiful_skin big_eyes thin face-->
 <!--erase_dark_circles_under_eyes&remove_mole&skin_mode range from [0,1,2]-->
-<CasioBeautyVersion version="1"></CasioBeautyVersion>
 <CasioBeautyParams>
 	<Mode name="Preview">
 		<Gender gender="Female">
