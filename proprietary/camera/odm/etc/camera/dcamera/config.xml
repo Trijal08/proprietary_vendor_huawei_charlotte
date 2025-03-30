@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="iso-8859-1"?>
 <CONFIG_PARA>
-        <EDOF_ON value="1"/>
-        <EDOF_MONO_ON value="1"/>
-        <EDOF_ZOOM_RATIO value="3"/>
+  <EDOF_ON value="1" />
+  <EDOF_MONO_ON value="1" />
+  <EDOF_ZOOM_RATIO value="3" />
 </CONFIG_PARA>

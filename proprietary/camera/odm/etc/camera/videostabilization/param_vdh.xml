@@ -1,22 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="iso-8859-1"?>
 <Config>
-<!--  product instruction
-    because of the various orientation of sensor, there're some differences
-	of gyro and ois between MHA and VV. So identify the target product for algo
-	0 represents MHA&LON
-	1 represents VV
-	2 represents STANF
-	3 represents AB
-    5 represents EMILY
-    6 represents CHARLOTTE
-    7 represents NEO
-	If there're more products, just add to this list
--->
-    <productId value="6"/>
-    <zoomCorrection value="1"/>
-    <useSensorHub value="1"/>
-    <fiveAxisStable value="1"/>
-    <zoomCrcEnableId value="2"/>
-    <oisCameraId value="8"/>
-    <needDiffBitCfg value="1"/>
+  <productId value="6" />
+  <zoomCorrection value="1" />
+  <useSensorHub value="1" />
+  <fiveAxisStable value="1" />
+  <zoomCrcEnableId value="2" />
+  <oisCameraId value="8" />
+  <needDiffBitCfg value="1" />
 </Config>

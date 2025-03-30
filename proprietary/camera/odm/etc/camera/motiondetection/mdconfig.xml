@@ -1,30 +1,20 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="iso-8859-1"?>
 <MDAlgoConfig>
-    <!--HighSpeed2MidSpeed2LowSpeed Threshold in Raw Domain-->
-    <h2mRawThrd>1500</h2mRawThrd>
-    <m2lRawThrd>600</m2lRawThrd>
-    <!--Face Unmoiton2Motion Threshold in Raw Domain-->
-    <faceRawThrd>180</faceRawThrd>
-    <!--Scene Unmoiton2Motion Numb/Moiton2Unmotion Numb-->
-    <u2mNumStable>1</u2mNumStable>
-    <m2uNumStable>3</m2uNumStable>
-    <u2mNumShaking>6</u2mNumShaking>
-    <m2uNumShaking>1</m2uNumShaking>
-    <!--Anti Motion Banding Thrd-->
-    <mBandingStTh>8</mBandingStTh>
-    <mBandingRlTh>100</mBandingRlTh>
-    <!--motion Wins Disable Mask-->
-    <mDisableMask>1</mDisableMask>
-    <!--Sensitivity Enhence Switch-->
-    <smlAreaSwitch>1</smlAreaSwitch>
-    <rgbDetSwitch>1</rgbDetSwitch>
-    <!--globalMoiton Thrd-->
-    <globalMoitonTh>15</globalMoitonTh>
-    <!--4DTracking Switch AF&UI-->
-    <afTrackSwitch>1</afTrackSwitch>
-    <!--4DTracking ForecastRatio AF&UI-->
-    <afTrackForecast>1</afTrackForecast>
-    <!--4DTracking Space Time Filter Thrd---->
-    <tkSpaceFilterTh>2</tkSpaceFilterTh>
-    <tkTimeFilterTh>6</tkTimeFilterTh>
+  <h2mRawThrd>1500</h2mRawThrd>
+  <m2lRawThrd>600</m2lRawThrd>
+  <faceRawThrd>180</faceRawThrd>
+  <u2mNumStable>1</u2mNumStable>
+  <m2uNumStable>3</m2uNumStable>
+  <u2mNumShaking>6</u2mNumShaking>
+  <m2uNumShaking>1</m2uNumShaking>
+  <mBandingStTh>8</mBandingStTh>
+  <mBandingRlTh>100</mBandingRlTh>
+  <mDisableMask>1</mDisableMask>
+  <smlAreaSwitch>1</smlAreaSwitch>
+  <rgbDetSwitch>1</rgbDetSwitch>
+  <globalMoitonTh>15</globalMoitonTh>
+  <afTrackSwitch>1</afTrackSwitch>
+  <afTrackForecast>1</afTrackForecast>
+  <tkSpaceFilterTh>2</tkSpaceFilterTh>
+  <tkTimeFilterTh>6</tkTimeFilterTh>
 </MDAlgoConfig>

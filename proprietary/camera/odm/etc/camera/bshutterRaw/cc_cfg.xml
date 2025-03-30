@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="iso-8859-1"?>
 <module_calibration name="CC">
-<cc_subfunc_set> 1 0 1 1 1 0 0 0 0 2</cc_subfunc_set>
-<ccm_sat_illum> 5120 8192 16384 232 208</ccm_sat_illum>
-<ccm_sat_ratio> 768 512 128 64 256 256 256 256</ccm_sat_ratio>
+  <cc_subfunc_set>1 0 1 1 1 0 0 0 0 2</cc_subfunc_set>
+  <ccm_sat_illum>5120 8192 16384 232 208</ccm_sat_illum>
+  <ccm_sat_ratio>768 512 128 64 256 256 256 256</ccm_sat_ratio>
 </module_calibration>

@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <DetectorConfig>
 
   <!-- Specifies the max resolution of photos that this detector can accept
@@ -152,43 +153,3 @@
     <lockAreaPercentH>0</lockAreaPercentH>
 
 </DetectorConfig>
-
-<EyesSmileConfig>
-    <!-- 1 or 0 flags -->
-    <disableEyes>0</disableEyes>
-    <disableBlink>1</disableBlink>
-    <disableSmile>0</disableSmile>
-    <enableHiQEyes>0</enableHiQEyes>
-</EyesSmileConfig>
-
-<FaceFeaturesDetectionConfig>
-
-     <!-- Specifies the level of smoothing of the FFD tracking output.
-      Smoothing prevents abrupt changes of the reported face feature points position
-      that can happen because of random factors.
-      The valid values are in range [0 ... 100], where:
-        - 0 - no smoothing;
-        - 50 - medium smoothing;
-        - 100 - highest smoothing.
-      @note
-        Recommended value: 50 (in tracking mode)
-    -->
-    <smoothing>50</smoothing>
-
-    <!-- 0 or 1 flag
-    If set, the library detects a subset of basic feature points.
-      @note
-        This flag is only valid if tracking mode is set.
-    -->
-    <basicMode>1</basicMode>
-</FaceFeaturesDetectionConfig>
-
-<!-- List of points used when evaluating the FFD solution
-    Example:
-    <FFDEvalPoints>
-        <point number="0"> </point>
-        <point number="3"> </point>
-    </FFDEvalPoints>
--->
-<FFDEvalPoints>
-</FFDEvalPoints>

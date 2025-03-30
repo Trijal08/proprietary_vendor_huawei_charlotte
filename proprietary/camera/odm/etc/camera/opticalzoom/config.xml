@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="iso-8859-1"?>
 <CONFIG_PARA>
-        <OPTICAL_ZOOM_LOSSLESS_VALUE value="5"/>
-        <OPTICAL_ZOOM_MIDTHRESHOLD_VALUE value="3"/>
+  <OPTICAL_ZOOM_LOSSLESS_VALUE value="5" />
+  <OPTICAL_ZOOM_MIDTHRESHOLD_VALUE value="3" />
 </CONFIG_PARA>

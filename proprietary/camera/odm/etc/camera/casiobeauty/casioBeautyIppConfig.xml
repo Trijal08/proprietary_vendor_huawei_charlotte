@@ -1,10 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="iso-8859-1"?>
 <CONFIG_PARA>
-    <CASIO_SPECIFIC_BEAUTY_MODE_SUPPORTED value="0"/>
-	<!--0 ??????????????????, 1 ??????????????????????????????????-->
-	<CASIO_FRONT_IPP_SUPPORTED value="1"/>
-    <CASIO_REAR_IPP_SUPPORTED  value="0"/>
-    <!--0 not support, 1 arm only, 2 ivp only, 3 arm&ivp-->
-    <CASIO_FRONT_IPP_BYPASS_RATIO value="100"/>
-    <CASIO_REAR_IPP_BYPASS_RATIO value="100"/>
+  <CASIO_SPECIFIC_BEAUTY_MODE_SUPPORTED value="0" />
+  <CASIO_FRONT_IPP_SUPPORTED value="1" />
+  <CASIO_REAR_IPP_SUPPORTED value="0" />
+  <CASIO_FRONT_IPP_BYPASS_RATIO value="100" />
+  <CASIO_REAR_IPP_BYPASS_RATIO value="100" />
 </CONFIG_PARA>

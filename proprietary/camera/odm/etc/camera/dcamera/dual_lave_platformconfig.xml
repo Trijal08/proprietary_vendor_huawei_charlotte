@@ -1,107 +1,91 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Config>
-    <Global>
-        <HDCCalibW>3968</HDCCalibW> <!-- v600????????????????????????????????????????????? -->
-        <HDCCalibH>2976</HDCCalibH> 
-    </Global>
-    
-    <AlgorithmPreprocessInfo>
-        <distortionAlg enable="1">
-            <brownEnable>1</brownEnable>        <!-- 0: disable 1: enable -->
-            <bsplineEnable>1</bsplineEnable>    <!-- 0: disable 1: enable -->
-        </distortionAlg>
-        
-        <OTPRectifyEnable>1</OTPRectifyEnable>     <!-- 0: disable 1: enable -->            
-        
-        <selfLearnAlg enable="1">           <!-- 0: disable 1: enable -->
-            <!-- todo -->
-        </selfLearnAlg>
-        
-        <brightnessColorAdjustEnable>1</brightnessColorAdjustEnable>
-        <brightnessGrayAdajustEnable>1</brightnessGrayAdajustEnable>
-        <onlineDistortionEnable>0</onlineDistortionEnable>
-        <multipleOf8Enable>0</multipleOf8Enable>   <!-- ??????????????????8????????????????????????HL????????????-->
-    </AlgorithmPreprocessInfo>
-    
-    <AlgorithmDCInfo>
-        <portraitSegmentAlg enable="1">     <!-- 0: disable 1: enable -->
-            <modelWidth> 512 </modelWidth>
-            <modelHeight> 512 </modelHeight>
-            <modelPath>/vendor/etc/camera/cnnmodel/dualcamera/DualCamera_BC_PortraitSeg.cambricon</modelPath>
-            <isSoftmax>1</isSoftmax>
-            <normData>0</normData>
-        </portraitSegmentAlg>
-        
-        <sparseDispAlg enable="1">          <!-- 0: disable 1: enable -->
-            <DCEAlg enable="0">
-                <baseConfig>
-                    <ratio> 1 </ratio>    <!-- {1, 2} output resolution width/ratio-->
-                    <lrcheckEnable> 0 </lrcheckEnable>
-                </baseConfig>
-                <externConfig enable="0">
-                    <lrcheckEnable> 0 </lrcheckEnable>
-                </externConfig>
-            </DCEAlg>
-            <DMAPAlg enable="1">
-                <dmapVersion>1</dmapVersion>     <!--0:v150, 1:v160, 2:v200, 3:v250, ... 15:unknown-->
-                <baseConfig>
-                    <lrcheckEnable> 0 </lrcheckEnable>
-                </baseConfig>
-                <externConfig enable="1">
-                    <lrcheckEnable> 0 </lrcheckEnable>
-                </externConfig>
-            </DMAPAlg>
-            
-            <sparseOptAlg> 
-                <occOptEnable>1</occOptEnable>           <!-- 0: disable 1: enable -->
-                <connectFillEnable>0</connectFillEnable> <!-- 0: disable 1: enable -->
-                <blackFillEnable>1</blackFillEnable>    <!-- 0: disable 1: enable -->
-                <skyOptEnable>1</skyOptEnable>          <!-- 0: disable 1: enable -->
-                <subPixelsEnable>1</subPixelsEnable>    <!-- 0: disable 1: enable -->
-                <portraitMaskOptInterEnable>1</portraitMaskOptInterEnable>    
-                <portraitMaskOptOuterEnable>0</portraitMaskOptOuterEnable>    
-            </sparseOptAlg>
-        </sparseDispAlg>
-        
-        <denseDispAlg>
-            <opticalFlowAlg>
-                <ratio>1</ratio>                  <!-- {1, 2} output resolution width/ratio-->
-                <occEnable>1</occEnable>            <!-- 0: disable 1: enable -->
-                <headOptInterEnable>1</headOptInterEnable>    <!-- 0: disable 1: enable -->
-                <headOptOuterEnable>0</headOptOuterEnable>    <!-- 0: disable 1: enable -->
-            </opticalFlowAlg>
-            
-            <denseOptAlg>
-                <fingerEnable>1</fingerEnable>            <!-- 0: disable 1: enable -->
-                <deburrEnable>0</deburrEnable>            <!-- 0: disable 1: enable -->
-                <portraitPlaneEnable>1</portraitPlaneEnable>    <!-- 0: disable 1: enable -->
-                <cropAdaptEnable>1</cropAdaptEnable>
-            </denseOptAlg>
-        </denseDispAlg>
-    </AlgorithmDCInfo>
-    
-    <AlgorithmRFInfo>
-        <frontFilterEnable>1</frontFilterEnable>        <!-- 0: disable 1: enable -->
-        <edgeFilterEnable>1</edgeFilterEnable>          <!-- 0: disable 1: enable -->
-        <blurEnhanceRatio>1.0</blurEnhanceRatio>                      <!--  [0.5, 2.0] -->
-        <dofEnhanceRatio>1.0</dofEnhanceRatio>                       <!--  [0.5, 5.0] -->
-        <spotTh>220</spotTh>                            <!--  [80, 255] -->
-        <spotBrightnessEnhanceRatio>1.0</spotBrightnessEnhanceRatio>        <!--  [0.5, 5.0] -->
-        <errorSpotOptEnable>0</errorSpotOptEnable>        <!-- dxo open, product close -->
-        <portraitBlurEnhanceRatio>1.0</portraitBlurEnhanceRatio>      <!--  [0.5, 2.0] -->
-        <spotEnhanceEnable>0</spotEnhanceEnable>        <!-- dxo open, product close -->
-
-        <lowLightConnectAreaThRatio>70</lowLightConnectAreaThRatio>
-        <outSideCircleConnectAreaThRatio>20</outSideCircleConnectAreaThRatio>
-        <outSideOtherConnectAreaThRatio>40</outSideOtherConnectAreaThRatio>
-        <srcWeightSwirlAndDiscsRatio>5</srcWeightSwirlAndDiscsRatio>
-        <srcWeightHeartRatio>3</srcWeightHeartRatio>
-        <portraitAutoAdjustFocusPointEnable>1</portraitAutoAdjustFocusPointEnable> <!--????????????????????????????????????????????????-->
-
-    </AlgorithmRFInfo>
-
-    <ExternConfig>
-        <packDispRefMatImg>0</packDispRefMatImg> <!-- ?????????????????????????????? dxo open, product close-->
-    </ExternConfig>
-    
+  <Global>
+    <HDCCalibW>3968</HDCCalibW>
+    <HDCCalibH>2976</HDCCalibH>
+  </Global>
+  <AlgorithmPreprocessInfo>
+    <distortionAlg enable="1">
+      <brownEnable>1</brownEnable>
+      <bsplineEnable>1</bsplineEnable>
+    </distortionAlg>
+    <OTPRectifyEnable>1</OTPRectifyEnable>
+    <selfLearnAlg enable="1"></selfLearnAlg>
+    <brightnessColorAdjustEnable>1</brightnessColorAdjustEnable>
+    <brightnessGrayAdajustEnable>1</brightnessGrayAdajustEnable>
+    <onlineDistortionEnable>0</onlineDistortionEnable>
+    <multipleOf8Enable>0</multipleOf8Enable>
+  </AlgorithmPreprocessInfo>
+  <AlgorithmDCInfo>
+    <portraitSegmentAlg enable="1">
+      <modelWidth>512</modelWidth>
+      <modelHeight>512</modelHeight>
+      <modelPath>/vendor/etc/camera/cnnmodel/dualcamera/DualCamera_BC_PortraitSeg.cambricon</modelPath>
+      <isSoftmax>1</isSoftmax>
+      <normData>0</normData>
+    </portraitSegmentAlg>
+    <sparseDispAlg enable="1">
+      <DCEAlg enable="0">
+        <baseConfig>
+          <ratio>1</ratio>
+          <lrcheckEnable>0</lrcheckEnable>
+        </baseConfig>
+        <externConfig enable="0">
+          <lrcheckEnable>0</lrcheckEnable>
+        </externConfig>
+      </DCEAlg>
+      <DMAPAlg enable="1">
+        <dmapVersion>1</dmapVersion>
+        <baseConfig>
+          <lrcheckEnable>0</lrcheckEnable>
+        </baseConfig>
+        <externConfig enable="1">
+          <lrcheckEnable>0</lrcheckEnable>
+        </externConfig>
+      </DMAPAlg>
+      <sparseOptAlg>
+        <occOptEnable>1</occOptEnable>
+        <connectFillEnable>0</connectFillEnable>
+        <blackFillEnable>1</blackFillEnable>
+        <skyOptEnable>1</skyOptEnable>
+        <subPixelsEnable>1</subPixelsEnable>
+        <portraitMaskOptInterEnable>1</portraitMaskOptInterEnable>
+        <portraitMaskOptOuterEnable>0</portraitMaskOptOuterEnable>
+      </sparseOptAlg>
+    </sparseDispAlg>
+    <denseDispAlg>
+      <opticalFlowAlg>
+        <ratio>1</ratio>
+        <occEnable>1</occEnable>
+        <headOptInterEnable>1</headOptInterEnable>
+        <headOptOuterEnable>0</headOptOuterEnable>
+      </opticalFlowAlg>
+      <denseOptAlg>
+        <fingerEnable>1</fingerEnable>
+        <deburrEnable>0</deburrEnable>
+        <portraitPlaneEnable>1</portraitPlaneEnable>
+        <cropAdaptEnable>1</cropAdaptEnable>
+      </denseOptAlg>
+    </denseDispAlg>
+  </AlgorithmDCInfo>
+  <AlgorithmRFInfo>
+    <frontFilterEnable>1</frontFilterEnable>
+    <edgeFilterEnable>1</edgeFilterEnable>
+    <blurEnhanceRatio>1.0</blurEnhanceRatio>
+    <dofEnhanceRatio>1.0</dofEnhanceRatio>
+    <spotTh>220</spotTh>
+    <spotBrightnessEnhanceRatio>1.0</spotBrightnessEnhanceRatio>
+    <errorSpotOptEnable>0</errorSpotOptEnable>
+    <portraitBlurEnhanceRatio>1.0</portraitBlurEnhanceRatio>
+    <spotEnhanceEnable>0</spotEnhanceEnable>
+    <lowLightConnectAreaThRatio>70</lowLightConnectAreaThRatio>
+    <outSideCircleConnectAreaThRatio>20</outSideCircleConnectAreaThRatio>
+    <outSideOtherConnectAreaThRatio>40</outSideOtherConnectAreaThRatio>
+    <srcWeightSwirlAndDiscsRatio>5</srcWeightSwirlAndDiscsRatio>
+    <srcWeightHeartRatio>3</srcWeightHeartRatio>
+    <portraitAutoAdjustFocusPointEnable>1</portraitAutoAdjustFocusPointEnable>
+  </AlgorithmRFInfo>
+  <ExternConfig>
+    <packDispRefMatImg>0</packDispRefMatImg>
+  </ExternConfig>
 </Config>
