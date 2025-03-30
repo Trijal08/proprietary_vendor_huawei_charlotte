@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="GB2312"?>
+<CONFIG_PARA>
+	<front_functions_supported skin_smooth_supported="1" skin_tone_supported="0" eye_enlargement_supported="0" face_slender_supported="0" face_stereo_supported="0" eyecircle_removal_supported="0" mole_removal_supported="0"/>
+	<rear_functions_supported skin_smooth_supported="1" skin_tone_supported="0" eye_enlargement_supported="0" face_slender_supported="0" face_stereo_supported="0" eyecircle_removal_supported="0" mole_removal_supported="0"/>
+	<default_setting beautiful_skin="50" skin_mode="0" erase_dark_circles_under_eyes="0" big_eyes="0" thin_face="0" remove_mole="0" face_stereo="0"/>
+	<front_skin_color_range>0 0 0 0   0 0 0 0  0 0 0 0  0 0 0 0</front_skin_color_range>
+	<rear_skin_color_range>0 0 0 0   0 0 0 0  0 0 0 0  0 0 0 0</rear_skin_color_range>
+	<face_slender_range>0 10 20 30 40 50</face_slender_range>
+	<skin_smooth_range>0 10 20 30 40 50 60 70 80 90 100</skin_smooth_range>
+</CONFIG_PARA>

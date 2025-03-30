@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="GB2312"?>
+<CONFIG_PARA>
+    <CASIO_FRONT_PP_SUPPORTED value="1"/>
+    <CASIO_REAR_PP_SUPPORTED value="0"/>
+    <CASIO_FRONT_PP_BYPASS_RATIO value="100"/>
+    <CASIO_REAR_PP_BYPASS_RATIO value="100"/>
+</CONFIG_PARA>
