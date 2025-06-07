@@ -26,3 +26,18 @@ cc_prebuilt_library_shared {
 	prefer: true,
 	soc_specific: true,
 }
+
+android_app_import {
+	name: "Camera",
+	owner: "huawei",
+	apk: "system/app/Camera/Camera.apk",
+	certificate: "platform",
+	dex_preopt: {
+		enabled: false,
+	},
+	product_specific: true,
+	overrides: [
+		"Aperture",
+		"Camera2"
+	],
+}
